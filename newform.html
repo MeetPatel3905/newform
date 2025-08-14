@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .parent{
+        background-image: url("images.jpeg");
+        width: 100%;
+        height: 800px;
+        background-size: cover;
+        justify-content: center; /* Centers horizontally */
+      align-items: center;     /* Centers vertically */
+        
+        
+        
+    }
+    .child{
+        width: 350px;
+        height: 430px;
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 0.5);
+        margin: auto;
+      position: absolute;
+      top: 0; bottom: 0; left: 0; right: 0;
+      box-shadow: 1.5px 1.5px 1px 1px rgba(255, 255, 255, 0.9)
+
+    }
+    .one{
+        width: 280px;
+        height: 35px;
+        border-radius: 10px;
+        margin-left: 32px;
+        border-color: rgb(255, 255, 255);
+        background-color: rgba(255, 255, 255, 0.5);
+    
+    }
+    .two{
+        width: 280px;
+        height: 35px;
+        border-radius: 10px;
+        margin-left: 32px;
+        border-color: rgb(255, 255, 255);
+        background-color: rgba(255, 255, 255, 0.5);
+    }
+    .three{
+        font-size: xx-small;
+        margin-left: 32px;
+        
+    }
+    .four{
+        margin-left: 210px;
+        margin-top: -16px;
+        color: aliceblue;
+    }
+    .five{
+        width: 290px;
+        height: 35px;
+        border-radius: 10px;
+        margin-left: 35px;
+        
+    }
+    .six{
+        color: aliceblue;
+    }
+    .seven{
+        margin-left: 50px;
+        margin-top: -20px;
+        color: aliceblue;
+    }
+</style>
+<body>
+    <div class="parent">
+       <div class="child">
+        <h1 align="center">Login</h1><br>
+        <input type="text" class="one" placeholder=" Username"><br><br><br>
+        <input type="password" class="two" placeholder=" Password"><br><br>
+        <div>
+            <input type="checkbox" class="three">
+        </div>
+        <div class="seven">
+            Remember me
+        </div>
+        <div class="four">
+            Forgot Password?
+        </div><br><br>
+        <div>
+            <button class="five">Login</button>
+        </div><br>
+        <div align="center" class="six">
+            Don't have an account? Register
+        </div>
+
+       </div>
+    </div>
+</body>
+</html>
